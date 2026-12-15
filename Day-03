@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Day 3</title>
+</head>
+<body>
+  <nav>
+    <a href="https://codepen.io/editor/progressjadiebere/pen/01a25c82-7356-7d65-bdd5-b762556f52e9" target="_top">Home</a> |
+    <a href="https://codepen.io/editor/progressjadiebere/pen/01a25c96-0faf-778c-9cbf-1c73eccfb498" target="_top">About</a> |
+    <a href="https://codepen.io/editor/progressjadiebere/pen/01a25c96-f696-707b-b918-f8be26899fec" target="_top">Contact</a>
+  </nav>
+
+  <h1 align="center">Welcome to PRINCE SOPO INVESTMENTS NIG. LTD. Mini-Site</h1>
+  <p>Check out my favorite coding resource: 
+    <a href="https://mozilla.org" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>.
+  </p>
+</body>
+</html>
