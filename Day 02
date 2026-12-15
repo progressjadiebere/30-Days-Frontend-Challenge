@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY FAVORITE THINGS</title>
+  </head>
+  <body>
+    <h1 align="center"> MY FAVORITE THINGS </h1>
+    <hr>
+    <!-- HOBBIES SECTION -->
+    <h2>HOBBIES </h2>
+    <p>I enjoy:</p>
+    <ul>
+      <li>Coding </li>
+      <li>Listening to music</li>
+      <li>Playing Online Games </li>
+      <li>Surfing Social Media </li>
+    </ul>
+    <hr>
+    <!-- FAVORITE FOODS SECTION -->
+    <h2>FAVORITE FOODS </h2>
+    <p> No one <em>dares to drag these meals</em> with me:</p>
+    <ul>
+      <li>Rice
+        <ul>
+      <li>Smoky Jollof Rice & Turkey Meat</li>
+      <li>Fried Rice & Chicken </li>
+      <li> White Rice & Stew with Beef</li>
+    </ul>
+      </li>
+      <li>Swallow & Soup
+      <ul>
+        <li>Eba with Rugged Draw Soup</li>
+        <li>Fufu with Protein Garnished Egusi Soup</li>
+      </li>
+    </ul>
+      <hr>
+      <!-- GOALS SECTION-->
+      <h2>GOALS</h2>
+      <p>I look forward to seeing <mark> myself achieve these goals</mark> soonest:</p>
+      <ol>
+        <li>Having the basic Necessities of man; Healthy Food, Shelter, Clothing and Mobility <i><strong>(Lamborghini Aventador)</strong></i></li>
+        <br>
+        <li>Completing my Journey on TS Academy and come out with a good report</li>
+        <p>
+        <li>Get a good Paying Remote Job offer as a Software Developer </li>
+        </p>
+      </ol>
+  </body>
+</html>
