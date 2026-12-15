@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> PRINCE SOPO's School Timetable </title>
+</head>
+<body>
+
+  <!-- border="1" -->
+  <table border="1">
+
+    <!-- Title of the table -->
+   <caption><h2> PRINCE SOPO's WEEKLY CLASS TIMETABLE</h2></caption>
+
+    <!--  (Days of the week) -->
+    <thead>
+      <tr>
+        <th scope="col">Time</th>
+        <th scope="col">Monday</th>
+        <th scope="col">Tuesday</th>
+        <th scope="col">Wednesday</th>
+        <th scope="col">Thursday</th>
+        <th scope="col">Friday</th>
+      </tr>
+    </thead>
+
+    <!-- Main timetable lessons -->
+    <tbody>
+
+      <!-- Period 1: Wednesday has a double period (rowspan="2") -->
+      <tr>
+        <th scope="row">8:00 am - 9:00 am</th>
+        <td>Mathematics</td>
+        <td>English Language</td>
+        <td rowspan="2">Computer Studies  <b><i>(Double Period)</i></b> </td>
+        <td>Biology</td>
+        <td>Chemistry</td>
+      </tr>
+
+      <!-- Period 2: Wednesday is skipped here because Period 1 covers it -->
+      <tr>
+        <th scope="row">9:00 am - 10:00 am</th>
+        <td>Physics</td>
+        <td>Geography</td>
+        <td>Economics</td>
+        <td>Literature-in-English</td>
+      </tr>
+
+      <!-- Morning Break: Merged across all 5 days (colspan="5") -->
+      <tr>
+        <th scope="row">10:00 am - 10:30 am</th>
+        <td align="center" colspan="5"><strong> LONG BREAK</strong></td>
+      </tr>
+
+      <!-- Period 3 -->
+      <tr>
+        <th scope="row">10:30 am - 11:30 am</th>
+        <td>Civic Education</td>
+        <td>Mathematics</td>
+        <td>English Language</td>
+        <td>Government</td>
+        <td>Agricultural Science</td>
+      </tr>
+
+      <!-- Period 4 (Crosses from am to pm) -->
+      <tr>
+        <th scope="row">11:30 am - 12:30 pm</th>
+        <td>Biology</td>
+        <td>Chemistry</td>
+        <td>Mathematics</td>
+        <td>Physics</td>
+        <td>Civic Education</td>
+      </tr>
+
+      <!-- Period 5 -->
+      <tr>
+        <th scope="row">12:30 pm - 1:30 pm</th>
+        <td>English Language</td>
+        <td>Economics</td>
+        <td>Agricultural Science</td>
+        <td>Computer Studies</td>
+        <td> Christian Religious Studies</td>
+      </tr>
+
+      <!-- Afternoon Break: Merged across all 5 days (colspan="5") -->
+      <tr>
+        <th scope="row">1:30 pm - 2:00 pm</th>
+        <td align="center" colspan="5"><strong> SHORT BREAK</strong></td>
+      </tr>
+
+      <!-- Period 6 -->
+      <tr>
+        <th scope="row">2:00 pm - 3:00 pm</th>
+        <td>Geography</td>
+        <td>Civic Education</td>
+        <td>Literature-in-English</td>
+        <td>Mathematics</td>
+        <td>Practical Lab</td>
+      </tr>
+
+      <!-- Period 7 (Closing period at 4:00 pm) -->
+      <tr>
+        <th scope="row">3:00 pm - 4:00 pm</th>
+        <td>Further Maths</td>
+        <td>Computer Studies</td>
+        <td>History</td>
+        <td>English Language</td>
+        <td>Sports Activities</td>
+      </tr>
+
+    </tbody>
+
+    <!-- Bottom footer note merged across all 6 columns -->
+    <tfoot>
+      <tr>
+        <td align="center" colspan="6"><i><strong> First Term Timetable </strong></i></td>
+      </tr>
+    </tfoot>
+
+  </table>
+
+</body>
+</html>
