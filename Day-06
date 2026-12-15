@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+</head>
+<body>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend><h3 align="center" Student details</h3></legend>
+
+      <!-- Full Name -->
+      <label for="fullname">Full name:</label>
+      <input type="text" id="fullname" name="fullname" required>
+      <br><br>
+
+      <!-- Email -->
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      <br><br>
+
+      <!-- Password -->
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password">
+      <br><br>
+
+      <!-- Date of Birth -->
+      <label for="dob">Date of birth:</label>
+      <input type="date" id="dob" name="dob">
+      <br><br>
+
+      <!-- Gender -->
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <br><br>
+
+      <!-- Course -->
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+      </select>
+      <br><br>
+
+      <!-- Interests -->
+      <label>Interests:</label>
+      <input type="checkbox" id="coding" name="interests" value="coding">
+      <label for="coding">Coding</label>
+
+      <input type="checkbox" id="design" name="interests" value="design">
+      <label for="design">Design</label>
+
+      <input type="checkbox" id="reading" name="interests" value="reading">
+      <label for="reading">Reading</label>
+      <br><br>
+
+      <!-- Message -->
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4" cols="30"></textarea>
+      <br><br>
+
+      <!-- Buttons -->
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+
+    </fieldset>
+  </form>
+
+</body>
+</html>
